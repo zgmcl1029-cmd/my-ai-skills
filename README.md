@@ -24,6 +24,17 @@
 - `agent-reach` 使用本机已安装的 1.6.2 版本，官方仓库为版本模板发布方式，故以本机可用版本为准。
 - `ppt-master` 首次使用需在其目录执行 `pip install -r requirements.txt`；`openmontage` 需 Python 3.10+、FFmpeg、Node.js 18+ 并执行 `make setup`；`genoffice` 需安装 GenOffice 桌面应用或配置 CLI；`agent-reach` 需按原说明安装 `agent-reach` 命令。
 
+## 完整压缩包（packages/）
+
+除目录文件外，`packages/` 目录提供 8 个 Skill 的完整 zip 备份。超过 25MB 的包已按 `.001`、`.002`… 分卷，下载后合并解压即可：
+
+Windows 命令提示符：
+```
+copy /b <名称>.zip.001 + <名称>.zip.002 + ... <名称>.zip
+```
+
+合并后解压到 `~/.workbuddy/skills/` 下对应目录名即可使用。
+
 ## 版权
 
 所有源码版权归各原作者所有，本仓库仅作本机安装备份，重新分发请遵守各目录内对应 LICENSE（AGPL-3.0 项目需保留源码与许可证）。
